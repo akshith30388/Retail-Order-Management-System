@@ -1,0 +1,13 @@
+package com.example.retailorder;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class RetailOrderManagementApplication {
+
+	public static void main(String[] args) {
+		SpringApplication.run(RetailOrderManagementApplication.class, args);
+	}
+
+}
